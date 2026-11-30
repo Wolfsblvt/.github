@@ -41,39 +41,12 @@ funding model. An open-source license can permit commercial use without promisin
 
 ## Commission Wolf
 
-You can hire Wolf for an audit, a thorough written recommendation, a second opinion, focused implementation or an
-ongoing technical role alongside your team. The full catalogue lives at **[wolfsblvt.com/consulting](https://wolfsblvt.com/consulting/)**, with a
-**[German version](https://wolfsblvt.com/de/beratung/)**.
+Paid consulting is separate from sponsorship. The offer, with prices, lives in one place:
+**[wolfsblvt.com/consulting](https://wolfsblvt.com/consulting/)** ([Deutsch](https://wolfsblvt.com/de/beratung/)).
+To ask about it, use the **[consulting form](https://contact.wolfsblvt.works/?product=wolfsblvt-com&category=consulting)** or email
+**[wolf@wolfsblvt.com](mailto:wolf@wolfsblvt.com)**.
 
-Typical work includes:
-
-- **AI-agent audits and workflow reviews:** understand why instructions get lost, tools are misused, tasks repeat or
-  a setup needs constant supervision. Receive findings, priorities and practical next steps.
-- **Autonomous agents and agent teams:** review or plan systems intended to work around the clock, including persistent
-  context, task scheduling, handoffs, permissions, cost limits and recovery.
-- **C#/.NET and JavaScript software reviews:** assess architecture, integrations, maintainability and an AI-built
-  application that has become a real business. Decide what to keep, improve or repair.
-- **Focused rescue work, automation and ongoing advice:** investigate a concrete problem, make a scoped correction or
-  arrange recurring paid work under a contract.
-
-Analysis and recommendations lead the offer. Wolf is particularly interested in startups and companies with real
-operational problems, and in longer-term business contracts where he can keep advising and working alongside the team.
-Serious independent builders are welcome too. A defined commission has an agreed scope and a concrete result; a whole
-system rebuild needs its own discovery, budget and agreement. Useful early findings can come quickly; deep analysis
-needs time and access to the relevant context. English and German are welcome. If you explicitly commission human-only work, Wolf personally performs both the
-analysis and the written response, without AI doing either. His ordinary workflows may use AI.
-
-Fees are quoted individually. Tight delivery deadlines can be agreed when the scope, availability and fee fit; an
-enquiry itself carries no response-time promise. An urgent first assessment and a full audit are different scopes.
-Ongoing work and reserved capacity need an appropriate contract and budget. Wolf is willing to adjust his current
-full-time working hours for a suitable engagement, with that commitment reflected in the agreement and fee.
-
-**[Enquire about consulting and contracts](https://contact.wolfsblvt.works/?product=wolfsblvt-com&category=consulting)**
-or email **[wolf@wolfsblvt.com](mailto:wolf@wolfsblvt.com)**. The English contact form preselects **Consulting & contracts**;
-you can write your message in English or German.
-
-Sponsorship supports the work. A commission purchases separately agreed work. A sponsorship payment does not book
-time, create a support contract or settle a consulting invoice.
+A sponsorship payment supports the work. It doesn't book time or settle a consulting invoice.
 
 ## Other professional and commercial enquiries
 

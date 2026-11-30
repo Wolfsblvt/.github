@@ -32,7 +32,7 @@ repository's file list.
 | --- | --- | --- |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution scope, reviewable changes, validation, and assistance disclosure | Fallback when no local guide exists |
 | [Pull-request template](.github/pull_request_template.md) | What changed, why, validation, and contribution context | Fallback when no local template exists |
-| [FUNDING.yml](FUNDING.yml) | Wolf's optional Ko-fi destination | Fallback when no local override exists; Sponsor display is controlled per repository |
+| [FUNDING.yml](FUNDING.yml) | Wolf's optional GitHub Sponsors and Ko-fi destinations | Fallback when no local override exists; Sponsor display is controlled per repository |
 | [Funding guide](funding.md) | Optional-support scope and product-specific offer boundaries | Explanatory guide; not inherited by GitHub |
 | [Sponsors commission copy](sponsors-commission.md) | Ready-to-publish invitation to commission Wolf | Editorial source; not inherited or automatically published |
 | [README.md](README.md) | This repository's scope, maintenance, and rights | Not inherited |
@@ -46,17 +46,19 @@ without turning this fallback into a rulebook for every project.
 
 ## Commission Wolf
 
-Wolf works with startups and companies on AI agents, autonomous agent teams, workflows and software. Paid audits,
-written recommendations and focused implementation draw on C#/.NET and JavaScript expertise. He is particularly
-interested in longer-term business contracts: carrying context forward, advising the team and following improvements
-through. The full catalogue explains situations, deliverables and human-only work by agreement.
+Wolf does short consulting sessions and bounded audits for AI agents and software, alongside his full-time job.
 
-**[Explore the consulting catalogue](https://wolfsblvt.com/consulting/)** ·
-[Deutsch: Beratung und Leistungen](https://wolfsblvt.com/de/beratung/) ·
-**[Ask about paid work](https://contact.wolfsblvt.works/?product=wolfsblvt-com&category=consulting)**
+- **Second Pair of Eyes** (€200 net): a 30-minute consulting call plus 30 minutes of his own review and assessment.
+- **Beyond One Agent** (€1,200 net for one person, €1,500 net for a small team of up to 5): a private workshop on agents that delegate, review each other and bring the real
+  decisions back to you.
+- **Audits and reviews** of agent setups, autonomous agent teams and code, vibecoded projects included. Quoted
+  individually.
 
-Scope, availability, delivery dates and fees are agreed individually. Sponsoring a project does not book consulting.
-The [funding guide](funding.md#commission-wolf) explains the relationship.
+**[See what he offers](https://wolfsblvt.com/consulting/)** ·
+[Deutsch](https://wolfsblvt.com/de/beratung/) ·
+**[Get in touch](https://contact.wolfsblvt.works/?product=wolfsblvt-com&category=consulting)**
+
+Sponsoring a project supports the work. It doesn't book consulting.
 
 ## Funding without promises
 
