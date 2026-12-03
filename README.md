@@ -32,8 +32,9 @@ repository's file list.
 | --- | --- | --- |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution scope, reviewable changes, validation, and assistance disclosure | Fallback when no local guide exists |
 | [Pull-request template](.github/pull_request_template.md) | What changed, why, validation, and contribution context | Fallback when no local template exists |
-| [FUNDING.yml](FUNDING.yml) | Wolf's optional Ko-fi destination | Fallback when no local override exists; Sponsor display is controlled per repository |
+| [FUNDING.yml](FUNDING.yml) | Wolf's optional GitHub Sponsors and Ko-fi destinations | Fallback when no local override exists; Sponsor display is controlled per repository |
 | [Funding guide](funding.md) | Optional-support scope and product-specific offer boundaries | Explanatory guide; not inherited by GitHub |
+| [Sponsors commission copy](sponsors-commission.md) | Ready-to-publish invitation to commission Wolf | Editorial source; not inherited or automatically published |
 | [README.md](README.md) | This repository's scope, maintenance, and rights | Not inherited |
 
 GitHub's [default community-file mechanism](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
@@ -42,6 +43,25 @@ downloads. A repository-local file overrides the matching default.
 
 Local policies can therefore carry exact build commands, branch rules, support routes, and contribution expectations
 without turning this fallback into a rulebook for every project.
+
+## Commission Wolf
+
+Wolf does short consulting sessions, a workshop and bounded audits for AI agents and software, alongside his
+full-time job.
+
+- **Second Pair of Eyes** (€200 net): a 30-minute consulting call, plus 30 minutes in which he reads what you sent
+  and writes up his assessment and a recommendation.
+- **[Beyond One Agent](https://wolfsblvt.com/consulting/beyond-one-agent/)** (€1,200 net for one person, €1,500 net
+  for a small team of up to 5): a private workshop on moving from prompting individual agents to coordinating agents
+  that work together. Orchestration, delegation and automated review, built on a real workflow of yours.
+- **Audits and reviews** of agent setups, autonomous agent teams and code, vibecoded projects included. Quoted
+  individually.
+
+**[See what he offers](https://wolfsblvt.com/consulting/)** ·
+[Deutsch](https://wolfsblvt.com/de/beratung/) ·
+**[Get in touch](https://contact.wolfsblvt.works/?product=wolfsblvt-com&category=consulting)**
+
+Sponsoring a project supports the work. It doesn't book consulting.
 
 ## Funding without promises
 
@@ -83,6 +103,17 @@ Repository-specific policy belongs with the repository that owns it.
 
 The initial publication was reviewed across Wolf's public repositories on 2026-08-20. That baseline does not replace
 the same file-by-file check for future additions.
+
+### Sponsors profile copy
+
+[`sponsors-commission.md`](sponsors-commission.md) is the complete insertion for Wolf's
+[GitHub Sponsors introduction](https://github.com/sponsors/Wolfsblvt). Keep the existing personal introduction and
+support explanation; insert this section before the closing project links. Publish it through the account's Sponsors
+profile editor after the catalogue and Works contact category are live. Merging this repository does not edit that
+dashboard. Tier prices, rewards and inherited `FUNDING.yml` are separate surfaces.
+
+Keep this insertion aligned with the actual catalogue. GitHub documents the
+[profile editing route](https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/editing-your-profile-details-for-github-sponsors).
 
 ## License
 
