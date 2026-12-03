@@ -34,7 +34,7 @@ repository's file list.
 | [Pull-request template](.github/pull_request_template.md) | What changed, why, validation, and contribution context | Fallback when no local template exists |
 | [FUNDING.yml](FUNDING.yml) | Wolf's optional GitHub Sponsors and Ko-fi destinations | Fallback when no local override exists; Sponsor display is controlled per repository |
 | [Funding guide](funding.md) | Optional-support scope and product-specific offer boundaries | Explanatory guide; not inherited by GitHub |
-| [Sponsors commission copy](sponsors-commission.md) | Ready-to-publish invitation to commission Wolf | Editorial source; not inherited or automatically published |
+| [Sponsors commission copy](sponsors-commission.md) | Short invitation to commission Wolf, linking to the offer | Editorial source; not inherited or automatically published |
 | [README.md](README.md) | This repository's scope, maintenance, and rights | Not inherited |
 
 GitHub's [default community-file mechanism](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
@@ -106,9 +106,10 @@ the same file-by-file check for future additions.
 
 ### Sponsors profile copy
 
-[`sponsors-commission.md`](sponsors-commission.md) is the complete insertion for Wolf's
-[GitHub Sponsors introduction](https://github.com/sponsors/Wolfsblvt). Keep the existing personal introduction and
-support explanation; insert this section before the closing project links. Publish it through the account's Sponsors
+[`sponsors-commission.md`](sponsors-commission.md) is a short section for Wolf's
+[GitHub Sponsors introduction](https://github.com/sponsors/Wolfsblvt). It names what he offers and links to the offer on
+wolfsblvt.com, with no prices, so it never goes stale against the site. Keep the existing introduction and support
+explanation; insert this section after "What your sponsorship supports", before the closing thanks. Publish it through the account's Sponsors
 profile editor after the catalogue and Works contact category are live. Merging this repository does not edit that
 dashboard. Tier prices, rewards and inherited `FUNDING.yml` are separate surfaces.
 
