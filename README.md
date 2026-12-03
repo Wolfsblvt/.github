@@ -49,10 +49,10 @@ without turning this fallback into a rulebook for every project.
 Wolf does short consulting sessions, a workshop and bounded audits for AI agents and software, alongside his
 full-time job.
 
-- **Second Pair of Eyes** (€238 incl. VAT): a 30-minute consulting call, plus 30 minutes in which he reads what you sent
+- **Second Pair of Eyes** (€200): a 30-minute consulting call, plus 30 minutes in which he reads what you sent
   and writes up his assessment and a recommendation.
-- **[Beyond One Agent](https://wolfsblvt.com/consulting/beyond-one-agent/)** (€1,428 for one person, €1,785 for a small team
-  of up to 5, incl. VAT): a private workshop on moving from prompting individual agents to coordinating agents
+- **[Beyond One Agent](https://wolfsblvt.com/consulting/beyond-one-agent/)** (€1,200 for one person, €1,500 for a small team
+  of up to 5): a private workshop on moving from prompting individual agents to coordinating agents
   that work together. Orchestration, delegation and automated review, built on a real workflow of yours.
 - **Audits and reviews** of agent setups, autonomous agent teams and code, vibecoded projects included. Quoted
   individually.
