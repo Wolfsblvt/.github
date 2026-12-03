@@ -46,11 +46,14 @@ without turning this fallback into a rulebook for every project.
 
 ## Commission Wolf
 
-Wolf does short consulting sessions and bounded audits for AI agents and software, alongside his full-time job.
+Wolf does short consulting sessions, a workshop and bounded audits for AI agents and software, alongside his
+full-time job.
 
-- **Second Pair of Eyes** (€200 net): a 30-minute consulting call plus 30 minutes of his own review and assessment.
-- **Beyond One Agent** (€1,200 net for one person, €1,500 net for a small team of up to 5): a private workshop on agents that delegate, review each other and bring the real
-  decisions back to you.
+- **Second Pair of Eyes** (€200 net): a 30-minute consulting call, plus 30 minutes in which he reads what you sent
+  and writes up his assessment and a recommendation.
+- **[Beyond One Agent](https://wolfsblvt.com/consulting/beyond-one-agent/)** (€1,200 net for one person, €1,500 net
+  for a small team of up to 5): a private workshop on moving from prompting individual agents to coordinating agents
+  that work together. Orchestration, delegation and automated review, built on a real workflow of yours.
 - **Audits and reviews** of agent setups, autonomous agent teams and code, vibecoded projects included. Quoted
   individually.
 
